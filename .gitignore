@@ -4,3 +4,4 @@
 CLAUDE.md
 .deploy.ps1
 node-portable/
+.wrangler/
