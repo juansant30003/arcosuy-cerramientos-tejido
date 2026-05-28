@@ -1,0 +1,5 @@
+name = "arcosuy-cerramientos-tejido"
+compatibility_date = "2025-01-01"
+
+[assets]
+directory = "./"
